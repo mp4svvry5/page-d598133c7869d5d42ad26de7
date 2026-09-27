@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://a.fnjjn.cn/sitemap.xml

@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "5827b2a67e8c751842ecdb73",
+  "owner": "mp4svvry5",
+  "repo": "page-d598133c7869d5d42ad26de7",
+  "title": "龙猫云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d598133c7869d5d42ad26de7",
+      "a": "龙猫云",
+      "b": "",
+      "entity": "龙猫云",
+      "brand": "龙猫云",
+      "separator": "",
+      "path": "index.html",
+      "hash": "9569e808beb3e7d2273aa858fa665e8523f255a43a45d7e5df2d7ab0ebd8996a",
+      "content": {
+        "keyword1": "龙猫云",
+        "keyword2": "",
+        "primary_entity": "龙猫云",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "龙猫云官方网站集中介绍机场订阅、VPN网络加速与客户端下载，按选套餐、导入订阅、连接验证的顺序帮助完成配置。",
+          "AI_DESCRIPTION": "龙猫云官方网站集中介绍机场订阅、VPN网络加速与客户端下载，按选套餐、导入订阅、连接验证的顺序帮助完成配置。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>*{box-sizing:border-box;margin:0;padding:0}html,body{max-width:100%;overflow-x:hidden}body{font-family:\"PingFang SC\",\"Hiragino Sans GB\",\"Noto Sans SC\",\"Microsoft YaHei\",sans-serif;background:#061428;color:#e7f3fb;line-height:1.65;font-size:16px}a{color:#2ee6d6}header{background:#082038;border-bottom:1px solid #1a3a5c;padding:10px 14px} .wrap{max-width:880px;margin:0 auto;padding:0 14px} .brand-bar{font-weight:700;color:#2ee6d6;font-size:1.02rem;margin-bottom:8px}nav{display:flex;flex-wrap:wrap;gap:8px 14px}nav a{color:#c5d9e8;font-size:.92rem}main{padding:16px 0 36px} .hero{background:#0c2340;border:1px solid #1a3a5c;border-radius:10px;padding:16px;margin:12px 0 18px}h1{font-size:1.68rem;line-height:1.3;color:#fff;margin-bottom:8px} .lead{color:#b7c9d8}h2{font-size:1.2rem;color:#2ee6d6;margin:22px 0 10px;padding-bottom:6px;border-bottom:1px solid #1a3a5c}h3{font-size:1.02rem;color:#d4eef2;margin:4px 0 4px}p{margin:0 0 10px} .toc{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px} .toc a{background:#123a48;color:#d7f8f4;border:1px solid #1a4a58;border-radius:6px;padding:4px 8px;font-size:.82rem} .cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 14px} .card{background:#0c2340;border:1px solid #1a3a5c;border-radius:8px;padding:12px} .card p{margin:0;color:#c5d9e8;font-size:.94rem} .steps{display:grid;grid-template-columns:1fr;gap:8px;margin:10px 0 14px} .step{display:flex;gap:10px;background:#0c2340;border:1px solid #1a4a58;border-left:4px solid #2ee6d6;border-radius:8px;padding:10px 12px} .num{flex:0 0 28px;height:28px;border-radius:6px;background:#123a48;color:#2ee6d6;font-weight:700;text-align:center;line-height:28px;font-size:.9rem} .step h3{margin:0 0 4px;font-size:1rem} .step p{margin:0;font-size:.92rem;color:#c5d9e8} .panel{background:#0c2340;border:1px solid #1a3a5c;border-radius:8px;padding:12px;margin:10px 0 14px}details{background:#0c2340;border:1px solid #1a3a5c;border-radius:8px;padding:10px 12px;margin:0 0 8px}summary{color:#fff;font-weight:600}details p{margin:8px 0 0;color:#c5d9e8;font-size:.95rem}footer{border-top:1px solid #1a3a5c;padding:16px 0;color:#9fb4c7;font-size:.88rem}@media (max-width:560px){.cards{grid-template-columns:1fr}h1{font-size:1.42rem}}</style><header><div class=\"wrap\"><div class=\"brand-bar\">龙猫云官网</div><nav><a href=\"#intro\">简介</a><a href=\"#scenes\">场景</a><a href=\"#setup\">配置流程</a><a href=\"#plans\">套餐</a><a href=\"#clients\">客户端下载</a><a href=\"#guide\">使用说明</a><a href=\"#faq\">问答</a></nav></div></header><main><div class=\"wrap\"><section class=\"hero\"><h1>龙猫云</h1><p class=\"lead\">龙猫云把机场订阅、VPN 网络加速和客户端下载收成一条可执行路径。先完成配置流程，再对照套餐与客户端分区，避免还没导入订阅就反复更换软件。</p><div class=\"toc\"><a href=\"#setup\">从配置开始</a><a href=\"#plans\">查看套餐</a><a href=\"#clients\">官方下载</a><a href=\"#faq\">常见问题</a></div></section><section id=\"intro\"><h2>品牌简介</h2><p>龙猫云是面向个人与小团队的机场与 VPN 加速服务品牌。本页作为龙猫云官方网站说明页，只讲能够公开陈述的事：如何选择订阅、如何进行客户端下载、以及如何把订阅写入客户端并完成连通验证。</p><p>若你在寻找梯子、加速器或机场订阅，龙猫云的重点不在无法核实的参数，而在于把「对照套餐 → 下载客户端 → 导入订阅 → 选择节点连接」写成能跟着做的步骤。未提供核验依据的节点规模、测速成绩或用户评价，本页不予编写。</p></section><section id=\"scenes\"><h2>使用场景</h2><p>同一套机场订阅可以覆盖多种日常访问，关键是先在客户端里完成导入，再按场景挑选节点，而不是为每个场景单独安装来路不明的加速器。</p><div class=\"cards\"><article class=\"card\"><h3>远程协作</h3><p>打开海外文档、会议与代码托管时，用已导入的订阅降低路径中断，保持登录态连续。</p></article><article class=\"card\"><h3>资料检索</h3><p>访问学术站点、公开数据库与技术文档，减少因网络路径导致的加载失败或验证页循环。</p></article><article class=\"card\"><h3>媒体内容</h3><p>在客户端完成连接后按套餐说明使用流媒体相关线路，是否解锁以当时节点列表为准。</p></article><article class=\"card\"><h3>出行与多终端</h3><p>手机与电脑轮换使用同一订阅。同时在线台数、流量额度以套餐分区的说明为准，正文不重复抄写数字。</p></article></div></section><section id=\"setup\"><h2>龙猫云配置流程</h2><p>下面按真实操作顺序排列。第一次使用龙猫云时，建议按编号做完再去更换节点，少走回头路。</p><div class=\"steps\"><article class=\"step\"><div class=\"num\">1</div><div><h3>确认需求再看套餐</h3><p>先判断自己更在意流量、设备数量还是线路类型，再到套餐区对照说明。不要先下载一堆客户端。</p></div></article><article class=\"step\"><div class=\"num\">2</div><div><h3>获取机场订阅</h3><p>完成选择后会得到订阅链接或二维码。这是龙猫云接入客户端的凭证，请只保存在本机，不要发到公开群组。</p></div></article><article class=\"step\"><div class=\"num\">3</div><div><h3>前往客户端下载</h3><p>打开本页客户端分区，选择与系统匹配的版本。官方下载以该分区展示的真实链接为准，此处不另写来源地址。</p></div></article><article class=\"step\"><div class=\"num\">4</div><div><h3>导入订阅</h3><p>安装并打开客户端，用「从 URL 导入」或扫码写入订阅。成功后应出现节点列表，而不是空白界面。</p></div></article><article class=\"step\"><div class=\"num\">5</div><div><h3>选择节点并连接</h3><p>按用途挑选节点后开启连接。办公检索、媒体或游戏可换不同线路试探，可用性以当时列表为准。</p></div></article><article class=\"step\"><div class=\"num\">6</div><div><h3>验证与排错</h3><p>用浏览器打开目标站点核对结果。若失败，依次检查订阅是否有效、系统时间是否准确、是否与系统代理冲突，再考虑更换节点。</p></div></article></div></section><section id=\"plans\"><h2>套餐说明</h2><p>价格与权益由下方模块统一展示，正文不改写、不复制套餐数字。选定后再回到配置流程第 2 步获取订阅。</p>{{PLANS_HTML}}</section><section id=\"clients\"><h2>客户端下载</h2><p>龙猫云需要先安装客户端再导入机场订阅。请按操作系统选择版本，完成官方下载后回到配置流程第 4 步继续导入。</p>{{CLIENTS_HTML}}</section><section id=\"guide\"><h2>日常使用说明</h2><div class=\"panel\"><h3>订阅更新</h3><p>线路调整后，先在客户端里手动更新订阅再连接，以免继续使用过期节点。</p><h3>分流习惯</h3><p>若客户端提供规则或分流，可让国内常用应用直连、跨境应用走代理，减少无关流量消耗。</p><h3>凭证保管</h3><p>订阅链接等同于接入凭证。更换设备时重新导入即可；共享设备前先查看套餐对同时在线的约定。</p></div></section><section id=\"faq\"><h2>常见问题</h2><details><summary>龙猫云是什么？和普通加速器有何不同？</summary><p>龙猫云是以机场订阅为核心的 VPN 网络加速品牌。你拿到的是可导入各类客户端的订阅，而不是只能绑定单一壳程序的加速器。配置顺序始终是：对照套餐、下载客户端、导入订阅、再连接。</p></details><details><summary>第一次使用龙猫云要准备什么？</summary><p>准备一台能安装客户端的设备、可用的订阅凭证，以及大约十几分钟跟完配置流程。不需要事先搜集节点名单。官方下载入口在本页客户端分区。</p></details><details><summary>可以跳过配置流程直接下载客户端吗？</summary><p>可以下载，但没有订阅时客户端里通常是空的。更稳妥的做法是先看套餐区确认方案，再下载对应系统的客户端并导入，否则容易反复重装。</p></details><details><summary>导入订阅后看不到节点怎么办？</summary><p>先检查链接是否完整、是否复制了多余空格，然后在客户端里手动更新订阅。仍空白时，确认系统时间准确，并排除多个代理程序抢占端口的情况。</p></details><details><summary>龙猫云适合哪些使用场景？</summary><p>适合远程协作、资料检索、媒体访问以及出行时在多台设备间切换。具体能同时在线多少台、流量如何计，请只以套餐分区为准。</p></details><details><summary>套餐里的流量和设备数量在哪里查看？</summary><p>全部写在本页套餐模块中。正文刻意不重复那些数字，避免和实时展示不一致。选定后按配置流程第 2 步获取订阅即可。</p></details><details><summary>客户端官方下载以哪里为准？</summary><p>以本页客户端下载分区展示的链接为准。这是龙猫云官网集中放置下载入口的位置，说明文字不另编地址，也不指向来路不明的第三方包。</p></details><details><summary>已经显示连接成功，个别网站仍打不开怎么办？</summary><p>先换一条节点再试，并确认浏览器没有残留错误代理。若只有个别站点失败，多半是该站点策略或节点临时不可用，不必立刻卸载客户端。</p></details></section></div></main><footer><div class=\"wrap\">龙猫云官方网站 · 说明机场订阅、VPN 加速器与客户端下载 · 导航仅指向本页栏目</div></footer>",
+          "hash": "b16fe3bfea3dcc11912a147ddbc41c79871fe303fa7ca943e9e8c3200de105d4",
+          "seo": {
+            "title": "龙猫云官网 - 机场订阅、VPN加速器与客户端下载",
+            "keywords": "龙猫云,龙猫云官网,龙猫云机场,龙猫云VPN,梯子,网络加速,加速器,客户端下载,官方下载,机场订阅",
+            "description": "龙猫云官方网站集中介绍机场订阅、VPN网络加速与客户端下载，按选套餐、导入订阅、连接验证的顺序帮助完成配置。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fnjjn.cn",
+    "host": "a.fnjjn.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "fnjjn.cn",
+      "url": "https://fnjjn.cn/",
+      "label": "歪兔(YToo)",
+      "apex": "fnjjn.cn",
+      "kind": null,
+      "identity": "ynw8vu9/page-851a18a89f72b3b2150fdb0d"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "2e9e6fd6e33a3804003c295945744614296cb9fcd16ddbed77a3e739a6b4ef2f",
+    "sitemap.xml": "e617ea7e7b39f6157a5dd0d708712fcfcd7200ea96f63180e11358064f030d74",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "db9b65e59eb2d91e7ee31dc43271d503736cb8aaae04d558d15991c45cc8e7c0",
+    "robots.txt": "88fb66d788399e68b0af0fc72a543684927b912a9854039d742749dda6995885",
+    "28a731598636d111328f6918dfe4e27e.txt": "0c76cb45fa2b0fe0aa63a074fa65784d3964f9aa78c96aa8e2ffdcc7d0e8619d"
+  },
+  "revision": "401c87855c651ed586ad78c9adeede0b20e12ebbf0ebadb9684ff55728245506"
+}
